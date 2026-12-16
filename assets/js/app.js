@@ -750,7 +750,7 @@
             "variant": "",
             "arch": "Intel & Apple Silicon",
             "provider": "Apple.com",
-            "url": "https://swcdn.apple.com/content/downloads/38/31/142-50020-A_7SHECS0ACF/ncy3h2j7nwse4aoz0rjot59fp0z9s4yf3o/InstallAssistant.pkg"
+            "url": "https://swcdn.apple.com/content/downloads/41/14/142-74223-A_H5G5MXYK6W/pda2h5x998ukm40i2pciefgiko6caf3llw/InstallAssistant.pkg"
         }],
         "kind": "choice"
     }]
@@ -765,7 +765,7 @@
             "variant": "",
             "arch": "Apple Silicon",
             "provider": "Apple.com",
-            "url": "https://swcdn.apple.com/content/downloads/52/46/142-50055-A_O5SYDX5BLY/c72meffi1hj2eaf9fgtakkgwds73ujrr5u/InstallAssistant.pkg"
+            "url": "https://swcdn.apple.com/content/downloads/14/21/142-81311-A_95T7MUXHJI/cs1e1tighchvfvkr9nds7jeljkl08cf1e5/InstallAssistant.pkg"
         }],
         "kind": "choice"
     }]
